@@ -32,13 +32,18 @@
 
 由QJOL Studios开发的二次元古风单机卡牌对战游戏
 
-### 最新版本 v0.2.2-demo
+### 最新版本 v0.2.3-demo
 
-- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.2-demo/ChanZhiYun-Setup-0.2.2-demo.exe" download>Windows 安装程序</a>
-- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.2-demo/ChanZhiYun-0.2.2-demo.apk" download>Android APK</a>
+- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.3-demo/ChanZhiYun-Setup-0.2.3-demo.exe" download>Windows 安装程序</a>
+- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.3-demo/ChanZhiYun-0.2.3-demo.apk" download>Android APK</a>
 
 <details>
 <summary>点击展开历史版本</summary>
+
+### v0.2.2-demo
+
+- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.2-demo/ChanZhiYun-Setup-0.2.2-demo.exe" download>Windows 安装程序</a>
+- <a href="https://github.com/QJOLStudios/qjolstudios.github.io/releases/download/v0.2.2-demo/ChanZhiYun-0.2.2-demo.apk" download>Android APK</a>
 
 ### v0.2.1-demo
 
